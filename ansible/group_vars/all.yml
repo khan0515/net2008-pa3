@@ -1,0 +1,3 @@
+ansible_python_interpreter: /usr/bin/python3
+summary_file: /out/summary.json
+page_title: Bytown Log Report
